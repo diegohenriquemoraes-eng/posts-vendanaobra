@@ -16,3 +16,6 @@
 [28/11 04:50:48] nada devido agora
 [28/11 05:26:28] nada devido agora
 [28/11 06:02:13] nada devido agora
+[29/11 01:31:06] baixado do Drive: 265 MB
+[29/11 01:31:13] IMG_1795 container 17957152863339625
+[29/11 01:32:28] PUBLICADO como teste IMG_1795 https://www.instagram.com/reel/DgT-jYrNp5H/ {'id': '18076523849782186', 'is_shared_to_feed': False, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DgT-jYrNp5H/'}
