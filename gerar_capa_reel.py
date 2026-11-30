@@ -48,9 +48,9 @@ DESTINO = os.path.join(BASE, "midia", "reels")
 LARG, ALT = 1080, 1920
 MARGEM = 96
 UTIL = LARG - 2 * MARGEM
-DOURADO = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026 (nome antigo mantido)
+DOURADO = (194, 168, 119)  # dourado fosco #C2A877 desde 01/12/2026 (nome antigo mantido)
 BRANCO = (255, 255, 255)
-FUNDO = (6, 10, 16)
+FUNDO = (10, 9, 19)
 ETIQUETA = "ALUPARTS PODCAST · EP25"
 Y_BASE = 1500                      # a base do bloco de texto
 

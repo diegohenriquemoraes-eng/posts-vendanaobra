@@ -17,8 +17,8 @@ from tipografia import fonte as _fonte_base
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 LARG, ALT = 1080, 1920
-NAVY_ESCURO = (13, 38, 68)
-DOURADO = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026 (nome antigo mantido)
+NAVY_ESCURO = (10, 9, 19)
+DOURADO = (194, 168, 119)  # dourado fosco #C2A877 desde 01/12/2026 (nome antigo mantido)
 BRANCO = (255, 255, 255)
 
 

@@ -42,9 +42,9 @@ LLMS = "https://vendanaobra.com.br/llms.txt"
 VERSAO = "202608"
 DIAS_PARA_RECICLAR = 180
 
-NAVY = (7 / 255, 16 / 255, 37 / 255)
+NAVY = (10 / 255, 9 / 255, 19 / 255)
 CREME = (250 / 255, 250 / 255, 247 / 255)
-OURO = (216 / 255, 184 / 255, 136 / 255)
+OURO = (194 / 255, 168 / 255, 119 / 255)
 LADO = 1080
 
 

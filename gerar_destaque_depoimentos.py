@@ -34,9 +34,9 @@ SELO = os.path.join("C:\\", "Users", "NOTE", "Desktop", "Perffec", "Claude",
                     "Logo-Venda10x", "selo-venda10x-1024.png")
 
 LARG, ALT = 1080, 1920
-NAVY = (13, 38, 68)
-NAVY_FUNDO = (9, 26, 47)
-DOURADO = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026 (nome antigo mantido)
+NAVY = (21, 20, 34)
+NAVY_FUNDO = (10, 9, 19)
+DOURADO = (194, 168, 119)  # dourado fosco #C2A877 desde 01/12/2026 (nome antigo mantido)
 BRANCO = (255, 255, 255)
 
 # papel de parede e balao do WhatsApp claro
