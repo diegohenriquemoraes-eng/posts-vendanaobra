@@ -3401,5 +3401,21 @@
   "seguidores": 12522,
   "colhido_em": "2026-11-29 05:41",
   "stories": []
+ },
+ {
+  "dia": "2026-11-30",
+  "seguidores": 12813,
+  "colhido_em": "2026-11-30 06:47",
+  "stories": [
+   {
+    "id": "18152022334560491",
+    "hora": "13:00",
+    "tipo": "VIDEO",
+    "views": 98,
+    "reach": 84,
+    "replies": 0,
+    "navigation": 79
+   }
+  ]
  }
 ]
