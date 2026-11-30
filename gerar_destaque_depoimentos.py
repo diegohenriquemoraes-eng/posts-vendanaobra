@@ -36,7 +36,7 @@ SELO = os.path.join("C:\\", "Users", "NOTE", "Desktop", "Perffec", "Claude",
 LARG, ALT = 1080, 1920
 NAVY = (13, 38, 68)
 NAVY_FUNDO = (9, 26, 47)
-DOURADO = (240, 168, 46)
+DOURADO = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026 (nome antigo mantido)
 BRANCO = (255, 255, 255)
 
 # papel de parede e balao do WhatsApp claro

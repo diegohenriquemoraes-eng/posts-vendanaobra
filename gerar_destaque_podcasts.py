@@ -44,7 +44,7 @@ NAVY = (13, 38, 68)
 NAVY_FUNDO = (9, 26, 47)
 # Champagne #D8B888: a cor oficial da marca desde 26/08/2026 (o dourado vivo
 # #F0A82E saiu). O destaque de depoimentos ainda usa o dourado antigo.
-CHAMPAGNE = (216, 184, 136)
+CHAMPAGNE = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026
 BRANCO = (255, 255, 255)
 CINZA = (150, 170, 195)
 

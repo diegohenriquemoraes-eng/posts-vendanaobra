@@ -18,7 +18,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 
 LARG, ALT = 1080, 1920
 NAVY_ESCURO = (13, 38, 68)
-DOURADO = (240, 168, 46)
+DOURADO = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026 (nome antigo mantido)
 BRANCO = (255, 255, 255)
 
 

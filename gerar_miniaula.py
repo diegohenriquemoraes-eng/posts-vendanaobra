@@ -35,7 +35,7 @@ UTIL = LARG - 2 * MARGEM
 # Paleta da marca (mesma do site e do carrossel de frase)
 NAVY = (24, 64, 111)            # #18406F
 NAVY_ESCURO = (13, 38, 68)
-DOURADO = (240, 168, 46)        # #F0A82E, o acento dos CTAs do site
+DOURADO = (211, 255, 40)  # verde-limão #D3FF28 desde 30/11/2026 (nome antigo mantido)        # #F0A82E, o acento dos CTAs do site
 BRANCO = (255, 255, 255)
 PRATA = (243, 243, 243)
 GRAFITE = (20, 19, 15)

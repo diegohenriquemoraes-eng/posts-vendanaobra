@@ -101,7 +101,7 @@ def gerar():
 <meta http-equiv="refresh" content="30">
 <title>Reels do EP25 — produção</title>
 <style>
- :root {{ --navy:#071025; --champagne:#D8B888; --texto:#EAF0F8; --apoio:#A9B7CC; --linha:#1B2942; }}
+ :root {{ --navy:#071025; --champagne:#D3FF28; --texto:#EAF0F8; --apoio:#A9B7CC; --linha:#1B2942; }}
  * {{ box-sizing:border-box; }}
  body {{ margin:0; padding:32px 24px 60px; background:var(--navy); color:var(--texto);
         font-family:"Segoe UI",system-ui,sans-serif; }}
