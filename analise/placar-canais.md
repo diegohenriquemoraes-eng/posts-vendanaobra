@@ -1,57 +1,58 @@
-# Placar dos canais — 2026-11-24 (últimos 7 dias)
+# Placar dos canais — 2026-12-01 (últimos 7 dias)
 
 ## Quanto cada porta publicou
 
 | Canal | No período | Total |
 |---|---:|---:|
-| YouTube Shorts | 0 | 263 |
-| Threads (blog, com link) | 0 | 33 |
-| Instagram | 27 (20 Reels) | — |
-| Blog | 0 | — |
+| YouTube Shorts | 0 | 286 |
+| Threads (blog, com link) | 1 | 34 |
+| Instagram | 47 (39 Reels) | — |
+| Blog | 2 | — |
 
 ## Google — a Colheita
 
-Período medido: 2026-11-16 a 2026-11-22 (o Search Console fecha os dados com 2 dias de atraso).
+Período medido: 2026-11-23 a 2026-11-29 (o Search Console fecha os dados com 2 dias de atraso).
 
 | | Agora | Antes | |
 |---|---:|---:|---|
-| Impressões | 12 | 16 | -25% |
+| Impressões | 4 | 12 | -67% |
 | Cliques | 0 | 0 | — |
 
 **O que trouxe gente**
 
 | consulta | impressões | cliques | posição |
 |---|---:|---:|---:|
-| orçamento de esquadrias de alumínio | 2 | 0 | 54 |
-| orçamento esquadrias de aluminio | 2 | 0 | 62 |
-| vender para construtoras | 2 | 0 | 44 |
-| como vender projetos de arquitetura online | 1 | 0 | 77 |
-| contabilidade de uma vidraçaria | 1 | 0 | 35 |
-| pnl vendas | 1 | 0 | 81 |
+| anticiclico | 1 | 0 | 77 |
 | quanto custa um crm para construção? | 1 | 0 | 1 |
-| quanto ganha um vidraceiro autônomo | 1 | 0 | 3 |
+| vendeobra | 1 | 0 | 6 |
+| vendi e n�o recebi posso pegar de volta | 1 | 0 | 9 |
 
 ## YouTube
 
-176 inscritos · 78400 views no total · 34 Reels ainda na fila para subir.
+180 inscritos · 79823 views no total · 41 Reels ainda na fila para subir.
 
 ## Instagram
 
-11767 seguidores.
+12989 seguidores.
 
 ## De onde veio quem entrou no site
 
-26 sessão(ões) no período. Atribuição de **primeiro toque**.
+513 sessão(ões) no período. Atribuição de **primeiro toque**.
 
 | origem | sessões | leads |
 |---|---:|---:|
-| direto | 15 | 0 |
-| instagram | 4 | 0 |
-| busca | 3 | 0 |
-| outro/social | 2 | 0 |
-| threads/post | 2 | 0 |
-
-Nenhum lead no período.
+| direto | 306 | 1 |
+| outro/paid | 69 | 0 |
+| instagram | 53 | 1 |
+| outro/social | 36 | 0 |
+| youtube/descricao | 20 | 0 |
+| facebook | 14 | 0 |
+| busca | 4 | 0 |
+| outro/localhost | 4 | 0 |
+| facebook/reel | 3 | 0 |
+| youtube/video | 2 | 0 |
+| instagram/direct | 1 | 0 |
+| threads/post | 1 | 0 |
 
 ## O que este placar ainda NÃO sabe
 
