@@ -47,8 +47,9 @@ def _transcrever(audio: pathlib.Path) -> str:
                         ("response_format", "text"), ("temperature", "0")):
         partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="{nome}"\r\n\r\n{valor}\r\n'.encode())
     partes.append(
-        f'--{limite}\r\nContent-Disposition: form-data; name="file"; filename="audio.mp3"\r\n'
-        f"Content-Type: audio/mpeg\r\n\r\n".encode() + audio.read_bytes() + b"\r\n"
+        f'--{limite}\r\nContent-Disposition: form-data; name="file"; filename="{audio.name}"\r\n'
+        f"Content-Type: {'video/mp4' if audio.suffix == '.mp4' else 'audio/mpeg'}\r\n\r\n".encode()
+        + audio.read_bytes() + b"\r\n"
     )
     partes.append(f"--{limite}--\r\n".encode())
     req = urllib.request.Request(
@@ -114,8 +115,15 @@ def legenda_da_fala(midia: dict) -> str | None:
             video = pathlib.Path(tmp) / "v.mp4"
             audio = pathlib.Path(tmp) / "a.mp3"
             urllib.request.urlretrieve(midia["media_url"], video)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vn",
-                            "-ac", "1", "-ar", "16000", "-b:a", "48k", str(audio)], check=True)
+            try:
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vn",
+                                "-ac", "1", "-ar", "16000", "-b:a", "48k", str(audio)], check=True)
+            except FileNotFoundError:
+                # O ubuntu-latest do GitHub nao traz mais o ffmpeg (01/12/2026). O Whisper
+                # do Groq aceita mp4 direto ate 25 MB; Reel de 1 a 2 min cabe.
+                if video.stat().st_size > 24_000_000:
+                    raise
+                audio = video
             fala = _transcrever(audio)
     except Exception as e:
         print(f"  (sem transcricao: {e})")
