@@ -59,6 +59,7 @@ import tempfile
 
 from distribuir import _linhas_uteis, coletar  # noqa: E402
 from distribuir_tiktok import chave_zernio, e_do_dia, selecionar, subir_midia  # noqa: E402
+from legenda_da_fala import legenda_da_fala  # noqa: E402
 
 AQUI = pathlib.Path(__file__).parent
 ESTADO = AQUI / "distribuidos_threads.json"
@@ -243,6 +244,12 @@ def main() -> None:
         legenda_ig = midia.get("caption") or ""
         texto = montar_texto(legenda_ig)
         print(f"\n[{midia['timestamp'][:10]}] {midia['permalink']}")
+        if texto is None:  # legenda so "Siga o @vendanaobra" (desde 20/11/2026)
+            fala = legenda_da_fala(midia)
+            if fala:
+                print("  texto tirado da fala do video")
+                legenda_ig = fala
+                texto = montar_texto(fala)
 
         if texto is None:
             print("  pulado: legenda sem texto")

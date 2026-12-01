@@ -84,8 +84,8 @@ def escrever(legenda: str) -> str | None:
             f"LEGENDA DO VÍDEO:\n{base}"
         )
         try:
-            corpo = json.dumps({"model": "groq/compound-mini", "temperature": 0.4,
-                                "max_tokens": 400,
+            corpo = json.dumps({"model": "openai/gpt-oss-120b", "reasoning_effort": "low", "include_reasoning": False, "temperature": 0.4,
+                                "max_tokens": 1400,
                                 "messages": [{"role": "user", "content": pedido}]}).encode("utf-8")
             req = urllib.request.Request(
                 "https://api.groq.com/openai/v1/chat/completions", data=corpo,

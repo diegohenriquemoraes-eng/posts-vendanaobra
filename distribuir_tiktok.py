@@ -66,6 +66,7 @@ from datetime import datetime, timedelta, timezone
 # Reaproveita coleta e limpeza de legenda do distribuidor do YouTube: a fonte
 # (Graph API) e a mesma e a regra "linha util" tambem.
 from distribuir import _linhas_uteis, coletar  # noqa: E402
+from legenda_da_fala import legenda_da_fala  # noqa: E402
 
 AQUI = pathlib.Path(__file__).parent
 ESTADO = AQUI / "distribuidos_tiktok.json"
@@ -414,6 +415,11 @@ def main() -> None:
         legenda_ig = midia.get("caption") or ""
         legenda = montar_legenda(legenda_ig)
         print(f"\n[{midia['timestamp'][:10]}] {midia['permalink']}")
+        if legenda is None:  # legenda so "Siga o @vendanaobra" (desde 20/11/2026)
+            fala = legenda_da_fala(midia)
+            if fala:
+                print("  legenda tirada da fala do video")
+                legenda = montar_legenda(fala)
 
         if legenda is None:
             print("  pulado: legenda sem texto")

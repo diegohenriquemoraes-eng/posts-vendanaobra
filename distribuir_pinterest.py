@@ -46,6 +46,7 @@ from datetime import datetime, timezone
 
 from distribuir import GRAPH, _linhas_uteis, coletar, titulo_para_busca, token_meta  # noqa: E402
 from distribuir_tiktok import _zernio, chave_zernio, e_do_dia, selecionar, subir_midia  # noqa: E402
+from legenda_da_fala import legenda_da_fala  # noqa: E402
 
 AQUI = pathlib.Path(__file__).parent
 ESTADO = AQUI / "distribuidos_pinterest.json"
@@ -273,6 +274,11 @@ def main() -> None:
         if i and args.pausa:
             time.sleep(args.pausa)
         legenda_ig = midia.get("caption") or ""
+        if not _linhas_uteis(legenda_ig):  # so "Siga o @vendanaobra" (desde 20/11/2026)
+            fala = legenda_da_fala(midia)
+            if fala:
+                print("  texto tirado da fala do video")
+                legenda_ig = fala
         titulo = titulo_para_busca(legenda_ig)
         descricao = montar_descricao(legenda_ig)
         print(f"\n[{midia['timestamp'][:10]}] {midia['permalink']}")

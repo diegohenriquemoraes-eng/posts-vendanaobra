@@ -112,9 +112,9 @@ def escrever(art: dict, reciclado: bool) -> str:
         try:
             corpo = json.dumps(
                 {
-                    "model": "groq/compound-mini",
+                    "model": "openai/gpt-oss-120b", "reasoning_effort": "low", "include_reasoning": False,
                     "temperature": 0.6 if reciclado else 0.4,
-                    "max_tokens": 500,
+                    "max_tokens": 1500,
                     "messages": [{"role": "user", "content": pedido}],
                 }
             ).encode("utf-8")

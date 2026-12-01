@@ -30,6 +30,14 @@ on:
         description: "Quantos videos nesta execucao (o teto diario continua valendo)"
         required: false
         default: "1"
+      teto:
+        description: "Teto diario so nesta execucao (carga de acervo; o TikTok aceita 15)"
+        required: false
+        default: "3"
+      pausa:
+        description: "Segundos entre um video e outro"
+        required: false
+        default: "0"
       ensaio:
         description: "Ensaio: mostra o que subiria, sem publicar"
         required: false
@@ -65,8 +73,9 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_TIKTOK_ACCOUNT_ID: ${{ secrets.ZERNIO_TIKTOK_ACCOUNT_ID }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}  # legenda pela fala (01/12/2026)
         run: |
-          args="--limite ${{ inputs.limite || 1 }}"
+          args="--limite ${{ inputs.limite || 1 }} --teto ${{ inputs.teto || 3 }} --pausa ${{ inputs.pausa || 0 }}"
           [ "${{ inputs.ensaio }}" = "true" ] && args="$args --ensaio"
           python distribuir_tiktok.py $args
 

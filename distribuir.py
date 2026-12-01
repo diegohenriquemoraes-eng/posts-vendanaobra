@@ -194,9 +194,9 @@ def titulo_para_busca(legenda: str) -> str | None:
         try:
             corpo = json.dumps(
                 {
-                    "model": "groq/compound-mini",
+                    "model": "openai/gpt-oss-120b", "reasoning_effort": "low", "include_reasoning": False,
                     "temperature": 0.3,
-                    "max_tokens": 120,
+                    "max_tokens": 1120,
                     "messages": [{"role": "user", "content": pedido}],
                 }
             ).encode("utf-8")
