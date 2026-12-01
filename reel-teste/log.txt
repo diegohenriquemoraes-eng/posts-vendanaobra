@@ -30,3 +30,4 @@
 [01/12 11:26:41] PUBLICADO como teste repost-2811 (copia do DgSLm0jB0Re) https://www.instagram.com/reel/DgaMKL2Ra7i/ {'id': '18125817805995626', 'caption': 'Siga o @vendanaobra', 'is_shared_to_feed': False, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DgaMKL2Ra7i/'}
 [01/12 11:42:56] PUBLICADO como teste repost-2811 em 1080p (copia do DgSLm0jB0Re; substitui o DgaMKL2Ra7i de 720p) https://www.instagram.com/reel/DgaOA0lJ7_G/ {'id': '17923730514466006', 'caption': 'Siga o @vendanaobra', 'is_shared_to_feed': False, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DgaOA0lJ7_G/'}
 [01/12 11:47:00] APAGADO pelo Chrome o teste de 720p DgaMKL2Ra7i; vale o de 1080p DgaOA0lJ7_G
+[01/12 13:06:31] nada devido agora
