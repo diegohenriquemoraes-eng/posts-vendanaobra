@@ -27,3 +27,4 @@
 [30/11 05:59:34] nada devido agora
 [30/11 07:04:58] nada devido agora
 [01/12 09:56:19] nada devido agora
+[01/12 11:26:41] PUBLICADO como teste repost-2811 (copia do DgSLm0jB0Re) https://www.instagram.com/reel/DgaMKL2Ra7i/ {'id': '18125817805995626', 'caption': 'Siga o @vendanaobra', 'is_shared_to_feed': False, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DgaMKL2Ra7i/'}
