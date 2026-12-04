@@ -3485,5 +3485,93 @@
     "navigation": 21
    }
   ]
+ },
+ {
+  "dia": "2026-12-03",
+  "seguidores": 13457,
+  "colhido_em": "2026-12-03 22:58",
+  "stories": [
+   {
+    "id": "17889753702690294",
+    "hora": "11:12",
+    "tipo": "VIDEO",
+    "views": 77,
+    "reach": 60,
+    "replies": 0,
+    "navigation": 65
+   },
+   {
+    "id": "18169120246487918",
+    "hora": "12:47",
+    "tipo": "VIDEO",
+    "views": 161,
+    "reach": 130,
+    "replies": 0,
+    "navigation": 53
+   },
+   {
+    "id": "18196231300408371",
+    "hora": "12:48",
+    "tipo": "VIDEO",
+    "views": 173,
+    "reach": 125,
+    "replies": 1,
+    "navigation": 62
+   },
+   {
+    "id": "18127774292314266",
+    "hora": "16:19",
+    "tipo": "IMAGE",
+    "views": 47,
+    "reach": 32,
+    "replies": 0,
+    "navigation": 43
+   },
+   {
+    "id": "18123828028968251",
+    "hora": "16:19",
+    "tipo": "IMAGE",
+    "views": 50,
+    "reach": 31,
+    "replies": 0,
+    "navigation": 47
+   },
+   {
+    "id": "18121401713099754",
+    "hora": "16:19",
+    "tipo": "IMAGE",
+    "views": 40,
+    "reach": 29,
+    "replies": 0,
+    "navigation": 38
+   },
+   {
+    "id": "18053662142817470",
+    "hora": "16:19",
+    "tipo": "IMAGE",
+    "views": 35,
+    "reach": 27,
+    "replies": 0,
+    "navigation": 32
+   },
+   {
+    "id": "18070252178623153",
+    "hora": "16:20",
+    "tipo": "IMAGE",
+    "views": 34,
+    "reach": 26,
+    "replies": 0,
+    "navigation": 31
+   },
+   {
+    "id": "18121880021090028",
+    "hora": "16:21",
+    "tipo": "IMAGE",
+    "views": 32,
+    "reach": 24,
+    "replies": 0,
+    "navigation": 29
+   }
+  ]
  }
 ]
