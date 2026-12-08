@@ -1,58 +1,39 @@
-# Placar dos canais — 2026-12-01 (últimos 7 dias)
+# Placar dos canais — 2026-12-08 (últimos 7 dias)
 
 ## Quanto cada porta publicou
 
 | Canal | No período | Total |
 |---|---:|---:|
-| YouTube Shorts | 0 | 286 |
-| Threads (blog, com link) | 1 | 34 |
-| Instagram | 47 (39 Reels) | — |
-| Blog | 2 | — |
+| YouTube Shorts | 0 | 306 |
+| Threads (blog, com link) | 4 | 36 |
+| Instagram | 34 (27 Reels) | — |
+| Blog | 3 | — |
 
 ## Google — a Colheita
 
-Período medido: 2026-11-23 a 2026-11-29 (o Search Console fecha os dados com 2 dias de atraso).
+Período medido: 2026-11-30 a 2026-12-06 (o Search Console fecha os dados com 2 dias de atraso).
 
 | | Agora | Antes | |
 |---|---:|---:|---|
-| Impressões | 4 | 12 | -67% |
+| Impressões | 9 | 4 | +125% |
 | Cliques | 0 | 0 | — |
 
 **O que trouxe gente**
 
 | consulta | impressões | cliques | posição |
 |---|---:|---:|---:|
-| anticiclico | 1 | 0 | 77 |
-| quanto custa um crm para construção? | 1 | 0 | 1 |
-| vendeobra | 1 | 0 | 6 |
-| vendi e n�o recebi posso pegar de volta | 1 | 0 | 9 |
+| vendeobra | 3 | 0 | 6 |
+| vendi e n�o recebi posso pegar de volta | 3 | 0 | 10 |
+| vendi e não recebi posso pegar de volta | 2 | 0 | 32 |
+| chatstart | 1 | 0 | 7 |
 
 ## YouTube
 
-180 inscritos · 79823 views no total · 41 Reels ainda na fila para subir.
+182 inscritos · 80632 views no total · 40 Reels ainda na fila para subir.
 
 ## Instagram
 
-12989 seguidores.
-
-## De onde veio quem entrou no site
-
-513 sessão(ões) no período. Atribuição de **primeiro toque**.
-
-| origem | sessões | leads |
-|---|---:|---:|
-| direto | 306 | 1 |
-| outro/paid | 69 | 0 |
-| instagram | 53 | 1 |
-| outro/social | 36 | 0 |
-| youtube/descricao | 20 | 0 |
-| facebook | 14 | 0 |
-| busca | 4 | 0 |
-| outro/localhost | 4 | 0 |
-| facebook/reel | 3 | 0 |
-| youtube/video | 2 | 0 |
-| instagram/direct | 1 | 0 |
-| threads/post | 1 | 0 |
+14238 seguidores.
 
 ## O que este placar ainda NÃO sabe
 
