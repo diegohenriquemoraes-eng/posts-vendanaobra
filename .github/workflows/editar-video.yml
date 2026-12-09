@@ -97,7 +97,9 @@ jobs:
       - uses: actions/checkout@v4
         with: { repository: diegohenriquemoraes-eng/editor-nuvem, token: "${{ secrets.GH_PAT }}", ref: main }
       - name: ferramentas
-        run: curl -sL $FFMPEG_URL | tar xJ && echo "$PWD/$(ls -d ffmpeg-master-*)/bin" >> $GITHUB_PATH
+        run: |
+          curl -sL $FFMPEG_URL | tar xJ && echo "$PWD/$(ls -d ffmpeg-master-*)/bin" >> $GITHUB_PATH
+          pip install -q numpy pillow
       - uses: actions/download-artifact@v4
         with:
           pattern: pedaco-*
