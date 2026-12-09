@@ -38,7 +38,7 @@ jobs:
       - name: ferramentas
         run: |
           curl -sL $FFMPEG_URL | tar xJ && echo "$PWD/$(ls -d ffmpeg-master-*)/bin" >> $GITHUB_PATH
-          pip install -q "opencv-python-headless<5" numpy
+          pip install -q "opencv-python-headless<5" numpy pillow
       - name: preparar
         if: inputs.etapa != 'render'
         run: |
@@ -70,7 +70,7 @@ jobs:
       - name: ferramentas
         run: |
           curl -sL $FFMPEG_URL | tar xJ && echo "$PWD/$(ls -d ffmpeg-master-*)/bin" >> $GITHUB_PATH
-          pip install -q "opencv-python-headless<5" numpy
+          pip install -q "opencv-python-headless<5" numpy pillow
           if python -c "import json,sys;p=json.load(open('${{ inputs.job }}/pedido.json'));sys.exit(0 if p.get('recorte') else 1)"; then
             sudo apt-get install -y -qq libegl1 libgles2 libgl1 >/dev/null
             pip install -q mediapipe && pip install -q --force-reinstall --no-deps "opencv-python-headless<5"
