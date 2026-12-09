@@ -1,9 +1,11 @@
 name: Reel com colab
-# Cortes Diego x Alef (09 a 17/12/2026): o Reel do dia sai as 07:00 de Brasilia (10:00 UTC) ja com
+# Cortes Diego x Alef (09 a 17/12/2026): o robo entra a partir das 06:20, deixa o container pronto e publica as 07:00 de Brasilia (10:00 UTC) ja com
 # @alefsabino2.0 e @alefsabino.mkt de colaboradores (a Graph API aceita; o Business Suite nao).
 # Em seguida o espelho do Facebook leva o Reel para a Pagina.
 on:
   schedule:
+    - cron: "20 9 * * *"
+    - cron: "35 9 * * *"
     - cron: "0 10 * * *"
     - cron: "20 10 * * *"
     - cron: "45 10 * * *"
@@ -21,7 +23,7 @@ permissions:
 jobs:
   postar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     env:
       IG_PUBLICAR_TOKEN: ${{ secrets.IG_PUBLICAR_TOKEN }}
       DRIVE_CLIENT_ID: ${{ secrets.DRIVE_CLIENT_ID }}

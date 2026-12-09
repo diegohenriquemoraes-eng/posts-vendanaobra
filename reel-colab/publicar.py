@@ -103,7 +103,9 @@ def salvar(fila):
 
 
 def devido(fila):
-    hoje, hora = agora().strftime("%Y-%m-%d"), agora().strftime("%H:%M")
+    # ate 45 min ANTES da hora: o container fica pronto antes e o media_publish espera a hora certa
+    # (o cron do GitHub atrasa; pedido do Diego: sair as 07:00)
+    hoje, hora = agora().strftime("%Y-%m-%d"), (agora() + timedelta(minutes=45)).strftime("%H:%M")
     return next((x for x in fila if not x.get("media_id") and x["data"] <= hoje
                  and (x["data"] < hoje or x["hora"] <= hora)), None)
 
@@ -149,6 +151,11 @@ def main():
         if not esperar(tok, cid):
             log("FALHOU antes de publicar; a proxima rodada tenta de novo")
             return
+        alvo = datetime.strptime(item["data"] + " " + item["hora"], "%Y-%m-%d %H:%M").replace(tzinfo=BRT)
+        falta = (alvo - agora()).total_seconds()
+        if falta > 0:
+            log(f"container pronto; esperando {falta:.0f} s ate {item['hora']}")
+            time.sleep(falta)
         item["estado"] = "publicando"
         salvar(fila)
         p = {}
