@@ -7,6 +7,9 @@ name: Relogio dos distribuidores
 # acordar para cobrir as proximas ~6 h. Os crons proprios dos distribuidores
 # continuam como segunda via — o teto diario e o registro de enviados evitam
 # duplicata. Tabela abaixo = os mesmos horarios dos crons, em Brasilia.
+# 10/12/2026: o reel-colab (cortes Diego x Alef, 07:00) entrou na tabela. O cron
+# dele nao disparou nenhuma das 6 janelas do dia. 06:20 prepara e publica as
+# 07:00; 07:50 e repescagem (a fila do reel-colab impede post duplo).
 
 on:
   schedule:
@@ -55,7 +58,9 @@ jobs:
              {"hora": "14:11", "workflow": "distribuir-pinterest.yml"},
              {"hora": "16:19", "workflow": "distribuir-pinterest.yml"},
              {"hora": "18:47", "workflow": "distribuir-pinterest.yml"},
-             {"hora": "21:57", "workflow": "distribuir-pinterest.yml"}
+             {"hora": "21:57", "workflow": "distribuir-pinterest.yml"},
+             {"hora": "06:20", "workflow": "reel-colab.yml", "inputs": {"modo": "publicar"}},
+             {"hora": "07:50", "workflow": "reel-colab.yml", "inputs": {"modo": "publicar"}}
             ]
         run: |
           args="--minutos ${{ inputs.minutos || 350 }}"
