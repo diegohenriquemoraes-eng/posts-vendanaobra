@@ -1,3 +1,6 @@
 [09/12 11:58:13] baixado do Drive: 41 MB
 [09/12 11:58:19] corte-08 container 17958445809339625
 [09/12 11:59:25] PUBLICADO com colab corte-08 https://www.instagram.com/reel/Dgu2QA_p9wK/ {'id': '18181894495471668', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/Dgu2QA_p9wK/'}
+[10/12 08:34:35] baixado do Drive: 35 MB
+[10/12 08:34:39] corte-03 container 17958556248339625
+[10/12 08:35:44] PUBLICADO com colab corte-03 https://www.instagram.com/reel/DgxDvL_SDjn/ {'id': '18144540868746987', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DgxDvL_SDjn/'}
