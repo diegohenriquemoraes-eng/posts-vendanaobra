@@ -6,3 +6,4 @@
 [10/12 08:35:44] PUBLICADO com colab corte-03 https://www.instagram.com/reel/DgxDvL_SDjn/ {'id': '18144540868746987', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DgxDvL_SDjn/'}
 [10/12 23:45:30] nada devido agora
 [10/12 23:51:18] nada devido agora
+[10/12 23:59:13] nada devido agora
