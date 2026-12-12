@@ -160,7 +160,7 @@ def groq_chat(msgs):
     for modelo in ("openai/gpt-oss-120b", "llama-3.3-70b-versatile"):
         try:
             req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", method="POST",
-                                         data=json.dumps({"model": modelo, "messages": msgs, "temperature": 0.3,
+                                         data=json.dumps({"model": modelo, "messages": msgs, "temperature": 0,
                                                           "response_format": {"type": "json_object"}}).encode(),
                                          headers={"Authorization": "Bearer " + os.environ["GROQ_API_KEY"],
                                                   "Content-Type": "application/json", "User-Agent": "reel-edits"})
@@ -178,6 +178,10 @@ def frase_gatilho(texto):
         "(vendas para empresas da construção civil). Na maioria das vezes, a frase é a FALA DO CLIENTE que o vídeo "
         "responde (objeção, pedido ou pergunta), escrita como o cliente fala; quando o vídeo não gira em torno de "
         "uma fala de cliente, é a ideia central em poucas palavras.\n"
+        "Quando o Diego cita no vídeo o que o cliente diz (em geral logo na primeira frase), copie essa fala quase "
+        "literalmente, enxugando só o que sobrar (ex.: fala 'Eu não entendi o que você colocou no orçamento' -> "
+        "NÃO ENTENDI O QUE ESTÁ NO ORÇAMENTO). Nunca descreva a situação de fora ('ORÇAMENTO CONFUSO'): a frase é "
+        "a voz do cliente.\n"
         "Regras: de 3 a 8 palavras; caixa-alta; sem ponto final; ponto de interrogação só se for pergunta; vírgula "
         "só onde a gramática pede; acentuação correta; nada de emoji, aspas ou travessão; use as palavras que "
         "aparecem na fala do vídeo sempre que possível.\n"
