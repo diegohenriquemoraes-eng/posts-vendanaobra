@@ -268,7 +268,7 @@ def editar_um(at, b, pasta_tmp):
     saida = pasta_tmp / "pronto.mp4"
     sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{ini}", "-to", f"{fim}", "-i", str(bruto), "-i", str(png),
        "-filter_complex", f"[0:v]{filtro_cor(bruto)},setsar=1[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]",
-       "-map", "[o]", "-map", "0:a:0", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30",
+       "-map", "[o]", "-map", "0:a:0", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "9M", "-bufsize", "18M", "-r", "30",
        "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(saida))
     return {"ini": ini, "fim": fim, "dur_bruto": round(dur, 2), "frase": frase, "linhas": linhas, "tam": tam,
