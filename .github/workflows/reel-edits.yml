@@ -5,10 +5,11 @@ name: Reel estilo Edits
 # publicar (perto de cada horario): container pronto antes, media_publish na hora certa, legenda "Siga o @vendanaobra".
 # Repo PUBLICO: nao gasta minutos do Actions. Nenhum segredo vai para log.
 on:
-  schedule:
-    - cron: "11,41 * * * *"             # editar
-    - cron: "40 12,17,21,0 * * *"       # publicar: 45 min antes de cada horario
-    - cron: "0,25,50 13,18,22,1 * * *"  # publicar: repescagens
+  # ENCERRADO em 12/12/2026 pelo Diego ("nao ficou bom"): crons comentados + workflow desativado (trava dupla).
+  # schedule:
+  #   - cron: "11,41 * * * *"
+  #   - cron: "40 12,17,21,0 * * *"
+  #   - cron: "0,25,50 13,18,22,1 * * *"
   workflow_dispatch:
     inputs:
       modo:
