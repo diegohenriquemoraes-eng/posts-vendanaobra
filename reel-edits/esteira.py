@@ -196,35 +196,37 @@ def linhas_da_frase(frase):
     p = frase.split()
     if len(p) <= 4 and len(frase) <= 20:
         return [frase]
-    melhor = min(range(1, len(p)), key=lambda k: abs(len(" ".join(p[:k])) - len(" ".join(p[k:]))))
+    # como nos Reels dele: a 1a linha igual ou mais larga que a 2a ("ME ENVIA A PROPOSTA / ATÉ AMANHÃ")
+    cortes = [k for k in range(1, len(p)) if len(" ".join(p[:k])) >= len(" ".join(p[k:]))] or list(range(1, len(p)))
+    melhor = min(cortes, key=lambda k: abs(len(" ".join(p[:k])) - len(" ".join(p[k:]))))
     return [" ".join(p[:melhor]), " ".join(p[melhor:])]
 
 
 def desenhar(frase, destino):
+    """Estilo "Clássico" com contorno do Instagram/Edits (12/12/2026, conferido em zoom contra os Reels dele):
+    Instagram Sans Bold engrossada (traço branco de `engrossar` px) + contorno preto cheio de `contorno` px."""
     from PIL import Image, ImageDraw, ImageFont
     linhas = linhas_da_frase(frase)
+    emb, cont = CONFIG["engrossar"], CONFIG["contorno"]
     larg_max = int(W * CONFIG["texto_largura"])
     tam = CONFIG["texto_tam_max"]
     while tam > 40:
         f = ImageFont.truetype(str(FONTE), tam)
-        if max(f.getlength(l) for l in linhas) <= larg_max:
+        if max(f.getlength(l) for l in linhas) + 2 * emb <= larg_max:
             break
-        tam -= 2
+        tam -= 1
     f = ImageFont.truetype(str(FONTE), tam)
     passo = int(tam * 1.12)
     alt_bloco = passo * (len(linhas) - 1) + tam
     y0 = int(H * CONFIG["texto_y"] - alt_bloco / 2)
-    contorno = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    texto = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    dc, dt = ImageDraw.Draw(contorno), ImageDraw.Draw(texto)
-    for i, l in enumerate(linhas):
-        x = (W - f.getlength(l)) / 2
-        y = y0 + i * passo
-        dc.text((x, y), l, font=f, fill=(0, 0, 0, 255), stroke_width=CONFIG["contorno"], stroke_fill=(0, 0, 0, 255))
-        dt.text((x, y), l, font=f, fill=(255, 255, 255, 255))
-    a = contorno.getchannel("A").point(lambda v: v * CONFIG["contorno_opacidade"] // 255)
-    contorno.putalpha(a)
-    Image.alpha_composite(contorno, texto).save(destino)
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    pos = [((W - f.getlength(l)) / 2, y0 + i * passo, l) for i, l in enumerate(linhas)]
+    for x, y, l in pos:
+        d.text((x, y), l, font=f, fill=(0, 0, 0, 255), stroke_width=emb + cont, stroke_fill=(0, 0, 0, 255))
+    for x, y, l in pos:
+        d.text((x, y), l, font=f, fill=(255, 255, 255, 255), stroke_width=emb, stroke_fill=(255, 255, 255, 255))
+    im.save(destino)
     return tam, linhas
 
 

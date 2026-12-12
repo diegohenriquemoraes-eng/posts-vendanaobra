@@ -1,7 +1,12 @@
 {
  "pasta_brutos": "1fgnpk0S9Je3BdeXsGeGukeFDsEEiXgq1",
  "pasta_prontos": "15fxmeiyIE_0vAwLi9UzPu3v1KKitVtD1",
- "horarios": ["10:20", "15:20", "19:20", "22:20"],
+ "horarios": [
+  "10:20",
+  "15:20",
+  "19:20",
+  "22:20"
+ ],
  "legenda": "Siga o @vendanaobra",
  "antecedencia_min": 60,
  "atraso_max_h": 3,
@@ -10,7 +15,7 @@
  "folga_fim": 0.4,
  "texto_y": 0.16,
  "texto_largura": 0.84,
- "texto_tam_max": 74,
- "contorno": 2,
- "contorno_opacidade": 110
+ "texto_tam_max": 86,
+ "contorno": 3,
+ "engrossar": 2
 }
