@@ -27,3 +27,4 @@
 [12/12 07:00:23] PUBLICADO com colab corte-06 https://www.instagram.com/reel/Dg1-D0Hh45A/ {'id': '18236322922334655', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/Dg1-D0Hh45A/'}
 [12/12 07:50:45] nada devido agora
 [12/12 22:19:25] nada devido agora
+[12/12 22:27:58] nada devido agora
