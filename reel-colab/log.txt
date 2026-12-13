@@ -32,3 +32,7 @@
 [12/12 23:05:35] nada devido agora
 [12/12 23:22:55] nada devido agora
 [13/12 00:07:27] nada devido agora
+[13/12 06:21:02] baixado do Drive: 61 MB
+[13/12 06:21:06] corte-05 container 17958980229339625
+[13/12 06:21:58] container pronto; esperando 2281 s ate 07:00
+[13/12 07:00:15] PUBLICADO com colab corte-05 https://www.instagram.com/reel/Dg4i1vQhqiV/ {'id': '18111054101525587', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/Dg4i1vQhqiV/'}
