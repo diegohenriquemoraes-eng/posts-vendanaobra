@@ -3725,5 +3725,57 @@
     "navigation": 98
    }
   ]
+ },
+ {
+  "dia": "2026-12-13",
+  "seguidores": 14969,
+  "colhido_em": "2026-12-13 11:22",
+  "stories": [
+   {
+    "id": "17975633328196251",
+    "hora": "17:21",
+    "tipo": "IMAGE",
+    "views": 89,
+    "reach": 71,
+    "replies": 0,
+    "navigation": 71
+   },
+   {
+    "id": "18241750552322306",
+    "hora": "17:25",
+    "tipo": "IMAGE",
+    "views": 67,
+    "reach": 53,
+    "replies": 0,
+    "navigation": 56
+   },
+   {
+    "id": "17990148615120959",
+    "hora": "17:28",
+    "tipo": "IMAGE",
+    "views": 54,
+    "reach": 45,
+    "replies": 0,
+    "navigation": 49
+   },
+   {
+    "id": "18135199927837589",
+    "hora": "17:28",
+    "tipo": "IMAGE",
+    "views": 48,
+    "reach": 40,
+    "replies": 0,
+    "navigation": 45
+   },
+   {
+    "id": "18233754496328152",
+    "hora": "05:51",
+    "tipo": "IMAGE",
+    "views": 20,
+    "reach": 17,
+    "replies": 0,
+    "navigation": 18
+   }
+  ]
  }
 ]
