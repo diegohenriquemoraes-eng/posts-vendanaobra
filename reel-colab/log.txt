@@ -43,3 +43,7 @@
 [13/12 23:00:36] nada devido agora
 [13/12 23:13:23] nada devido agora
 [13/12 23:36:56] nada devido agora
+[14/12 06:21:37] baixado do Drive: 36 MB
+[14/12 06:21:41] corte-02 container 17959122498339625
+[14/12 06:22:33] container pronto; esperando 2246 s ate 07:00
+[14/12 07:00:13] PUBLICADO com colab corte-02 https://www.instagram.com/reel/Dg7Hs6QyFh0/ {'id': '18112949041953195', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/Dg7Hs6QyFh0/'}
