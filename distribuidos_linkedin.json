@@ -716,5 +716,19 @@
   "17918032899589261": {
     "pulado": "sem numero/nome/resultado",
     "permalink": "https://www.instagram.com/reel/Dgqz5PYRwsd/"
+  },
+  "18112949041953195": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg7Hs6QyFh0/"
+  },
+  "18052046909828336": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg5BvYhJ9x0/"
+  },
+  "18111054101525587": {
+    "tentativas": 1,
+    "erro": "401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}",
+    "permalink": "https://www.instagram.com/reel/Dg4i1vQhqiV/",
+    "tentado_em": "2026-12-15T08:57:55+00:00"
   }
 }
