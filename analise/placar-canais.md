@@ -1,39 +1,41 @@
-# Placar dos canais — 2026-12-08 (últimos 7 dias)
+# Placar dos canais — 2026-12-15 (últimos 7 dias)
 
 ## Quanto cada porta publicou
 
 | Canal | No período | Total |
 |---|---:|---:|
-| YouTube Shorts | 0 | 306 |
-| Threads (blog, com link) | 4 | 36 |
-| Instagram | 34 (27 Reels) | — |
+| YouTube Shorts | 0 | 319 |
+| Threads (blog, com link) | 2 | 37 |
+| Instagram | 28 (23 Reels) | — |
 | Blog | 3 | — |
 
 ## Google — a Colheita
 
-Período medido: 2026-11-30 a 2026-12-06 (o Search Console fecha os dados com 2 dias de atraso).
+Período medido: 2026-12-07 a 2026-12-13 (o Search Console fecha os dados com 2 dias de atraso).
 
 | | Agora | Antes | |
 |---|---:|---:|---|
-| Impressões | 9 | 4 | +125% |
+| Impressões | 16 | 11 | +45% |
 | Cliques | 0 | 0 | — |
 
 **O que trouxe gente**
 
 | consulta | impressões | cliques | posição |
 |---|---:|---:|---:|
-| vendeobra | 3 | 0 | 6 |
-| vendi e n�o recebi posso pegar de volta | 3 | 0 | 10 |
-| vendi e não recebi posso pegar de volta | 2 | 0 | 32 |
-| chatstart | 1 | 0 | 7 |
+| vendi e n�o recebi posso pegar de volta | 9 | 0 | 8 |
+| vendeobra | 3 | 0 | 5 |
+| crm para construtoras | 1 | 0 | 10 |
+| networking budowlany | 1 | 0 | 82 |
+| qual é o custo médio de um bom software de vendas para empresas de construção civil? | 1 | 0 | 1 |
+| vendi e não recebi posso pegar de volta | 1 | 0 | 46 |
 
 ## YouTube
 
-182 inscritos · 80632 views no total · 40 Reels ainda na fila para subir.
+183 inscritos · 81500 views no total · 40 Reels ainda na fila para subir.
 
 ## Instagram
 
-14238 seguidores.
+15122 seguidores.
 
 ## O que este placar ainda NÃO sabe
 
