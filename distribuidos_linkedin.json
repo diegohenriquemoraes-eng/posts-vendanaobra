@@ -726,9 +726,57 @@
     "permalink": "https://www.instagram.com/reel/Dg5BvYhJ9x0/"
   },
   "18111054101525587": {
-    "tentativas": 1,
+    "tentativas": 2,
     "erro": "401: {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}",
     "permalink": "https://www.instagram.com/reel/Dg4i1vQhqiV/",
-    "tentado_em": "2026-12-15T08:57:55+00:00"
+    "tentado_em": "2026-12-16T20:26:36+00:00"
+  },
+  "18117724753892411": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhBVz9AvU_G/"
+  },
+  "18106659401430388": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhBO4-5Pijm/"
+  },
+  "18115770908626691": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhBBK6vvuvW/"
+  },
+  "17911977528605663": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhAzc8Lv4qg/"
+  },
+  "18100049000157172": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhAslV0BdpP/"
+  },
+  "18040006250906559": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhAnUOeBbag/"
+  },
+  "18028664822715879": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/DhARScbzii7/"
+  },
+  "18039320525909762": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg_aLOZPOsx/"
+  },
+  "17922491154556341": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg_FpDHP2hy/"
+  },
+  "18139085902762303": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg-qMCvvdqp/"
+  },
+  "18079878098767383": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg-Ha0-Jm5E/"
+  },
+  "18393286378236986": {
+    "pulado": "sem numero/nome/resultado",
+    "permalink": "https://www.instagram.com/reel/Dg9sgacvckV/"
   }
 }
