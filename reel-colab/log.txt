@@ -59,3 +59,4 @@
 [15/12 06:22:31] container pronto; esperando 2249 s ate 07:00
 [15/12 07:00:12] PUBLICADO com colab corte-04 https://www.instagram.com/reel/Dg9sgacvckV/ {'id': '18393286378236986', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/Dg9sgacvckV/'}
 [15/12 07:51:02] nada devido agora
+[16/12 01:25:11] nada devido agora
