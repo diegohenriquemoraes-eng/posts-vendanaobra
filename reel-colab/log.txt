@@ -79,3 +79,4 @@
 [17/12 07:53:26] baixado do Drive: 15 MB
 [17/12 07:53:30] corte-09 container 17959560390339625
 [17/12 07:54:19] PUBLICADO com colab corte-09 https://www.instagram.com/reel/DhDAlsAT4QC/ {'id': '17905291128610899', 'is_shared_to_feed': True, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DhDAlsAT4QC/'}
+[17/12 07:56:27] nada devido agora
