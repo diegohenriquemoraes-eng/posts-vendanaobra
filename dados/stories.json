@@ -3907,5 +3907,39 @@
   "seguidores": 15500,
   "colhido_em": "2026-12-19 03:07",
   "stories": []
+ },
+ {
+  "dia": "2026-12-20",
+  "seguidores": 15537,
+  "colhido_em": "2026-12-20 03:11",
+  "stories": [
+   {
+    "id": "18110992766343743",
+    "hora": "15:46",
+    "tipo": "IMAGE",
+    "views": 309,
+    "reach": 256,
+    "replies": 2,
+    "navigation": 262
+   },
+   {
+    "id": "17916525327665880",
+    "hora": "18:42",
+    "tipo": "VIDEO",
+    "views": 126,
+    "reach": 98,
+    "replies": 1,
+    "navigation": 123
+   },
+   {
+    "id": "18351427318279006",
+    "hora": "18:43",
+    "tipo": "IMAGE",
+    "views": 108,
+    "reach": 89,
+    "replies": 0,
+    "navigation": 94
+   }
+  ]
  }
 ]
