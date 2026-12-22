@@ -3975,5 +3975,30 @@
     "navigation": 66
    }
   ]
+ },
+ {
+  "dia": "2026-12-22",
+  "seguidores": 15634,
+  "colhido_em": "2026-12-22 04:30",
+  "stories": [
+   {
+    "id": "18158557342542286",
+    "hora": "17:20",
+    "tipo": "IMAGE",
+    "views": 75,
+    "reach": 61,
+    "replies": 0,
+    "navigation": 67
+   },
+   {
+    "id": "18104557718535790",
+    "hora": "18:16",
+    "tipo": "IMAGE",
+    "views": 50,
+    "reach": 42,
+    "replies": 0,
+    "navigation": 51
+   }
+  ]
  }
 ]
