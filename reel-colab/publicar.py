@@ -141,7 +141,7 @@ def main():
     try:
         r = chamada(API + IG + "/media", urllib.parse.urlencode({
             "media_type": "REELS", "video_url": url_v, "cover_url": url_c, "caption": item["legenda"],
-            "share_to_feed": "true", "collaborators": json.dumps(item.get("colab", [])),
+            "share_to_feed": "true", **({"collaborators": json.dumps(item["colab"])} if item.get("colab") else {}),
             "access_token": tok}).encode())
         if "id" not in r:
             log("container recusado:", r)
