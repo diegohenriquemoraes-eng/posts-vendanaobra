@@ -4006,5 +4006,48 @@
   "seguidores": 15688,
   "colhido_em": "2026-12-23 04:10",
   "stories": []
+ },
+ {
+  "dia": "2026-12-24",
+  "seguidores": 15736,
+  "colhido_em": "2026-12-24 04:21",
+  "stories": [
+   {
+    "id": "17890626291628385",
+    "hora": "09:39",
+    "tipo": "IMAGE",
+    "views": 119,
+    "reach": 101,
+    "replies": 0,
+    "navigation": 108
+   },
+   {
+    "id": "18145660102623643",
+    "hora": "09:43",
+    "tipo": "VIDEO",
+    "views": 112,
+    "reach": 91,
+    "replies": 0,
+    "navigation": 102
+   },
+   {
+    "id": "18003537708028891",
+    "hora": "09:45",
+    "tipo": "VIDEO",
+    "views": 106,
+    "reach": 84,
+    "replies": 0,
+    "navigation": 98
+   },
+   {
+    "id": "18127053680104328",
+    "hora": "11:07",
+    "tipo": "IMAGE",
+    "views": 81,
+    "reach": 71,
+    "replies": 0,
+    "navigation": 76
+   }
+  ]
  }
 ]
