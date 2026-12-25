@@ -4049,5 +4049,30 @@
     "navigation": 76
    }
   ]
+ },
+ {
+  "dia": "2026-12-25",
+  "seguidores": 15765,
+  "colhido_em": "2026-12-25 04:38",
+  "stories": [
+   {
+    "id": "18444545551196052",
+    "hora": "11:40",
+    "tipo": "VIDEO",
+    "views": 66,
+    "reach": 51,
+    "replies": 0,
+    "navigation": 58
+   },
+   {
+    "id": "18142257373648742",
+    "hora": "11:45",
+    "tipo": "VIDEO",
+    "views": 62,
+    "reach": 48,
+    "replies": 0,
+    "navigation": 54
+   }
+  ]
  }
 ]
