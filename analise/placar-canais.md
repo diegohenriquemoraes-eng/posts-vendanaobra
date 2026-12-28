@@ -1,40 +1,36 @@
-# Placar dos canais — 2026-12-21 (últimos 7 dias)
+# Placar dos canais — 2026-12-28 (últimos 7 dias)
 
 ## Quanto cada porta publicou
 
 | Canal | No período | Total |
 |---|---:|---:|
-| YouTube Shorts | 0 | 334 |
+| YouTube Shorts | 0 | 342 |
 | Threads (blog, com link) | 4 | 40 |
-| Instagram | 47 (41 Reels) | — |
-| Blog | 2 | — |
+| Instagram | 33 (28 Reels) | — |
+| Blog | 0 | — |
 
 ## Google — a Colheita
 
-Período medido: 2026-12-13 a 2026-12-19 (o Search Console fecha os dados com 2 dias de atraso).
+Período medido: 2026-12-20 a 2026-12-26 (o Search Console fecha os dados com 2 dias de atraso).
 
 | | Agora | Antes | |
 |---|---:|---:|---|
-| Impressões | 8 | 17 | -53% |
+| Impressões | 1 | 8 | -88% |
 | Cliques | 0 | 0 | — |
 
 **O que trouxe gente**
 
 | consulta | impressões | cliques | posição |
 |---|---:|---:|---:|
-| vendi e n�o recebi posso pegar de volta | 3 | 0 | 8 |
-| crm para construtoras | 2 | 0 | 1 |
-| crm para construtora | 1 | 0 | 9 |
-| venda crm | 1 | 0 | 58 |
-| vendeobra | 1 | 0 | 5 |
+| vendinha da construção | 1 | 0 | 60 |
 
 ## YouTube
 
-183 inscritos · 81735 views no total · 43 Reels ainda na fila para subir.
+186 inscritos · 82379 views no total · 42 Reels ainda na fila para subir.
 
 ## Instagram
 
-15606 seguidores.
+16082 seguidores.
 
 ## O que este placar ainda NÃO sabe
 
