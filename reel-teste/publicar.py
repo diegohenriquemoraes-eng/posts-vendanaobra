@@ -126,6 +126,21 @@ def devido(fila):
                  and (x["data"] < hoje or x["hora"] <= hora)), None)
 
 
+def freio(fila, tok):
+    """Protecao do perfil (31/12/2026): se as 2 ultimas variacoes com 1 dia ou mais ficaram abaixo de 20 views, para a fila."""
+    hoje = agora().strftime("%Y-%m-%d")
+    velhas = [x for x in fila if x.get("release") and x.get("media_id") and x["data"] < hoje][-2:]
+    vs = []
+    for x in velhas:
+        d = chamada(API + x["media_id"] + "/insights?" + urllib.parse.urlencode({"metric": "views", "access_token": tok}))
+        if not d.get("data"):
+            log("freio: sem numeros de", x["release"], d)
+            return False
+        vs.append(d["data"][0]["values"][0]["value"])
+    log("freio: views das ultimas", vs)
+    return len(vs) == 2 and max(vs) < 20
+
+
 def main():
     fila = json.loads(FILA.read_text(encoding="utf-8"))
     if "--checar" in sys.argv:   # confere Drive, Release e token do Instagram sem publicar nada
@@ -181,6 +196,9 @@ def main():
     tok = token()
     if item.get("estado") in ("publicando", "falhou"):   # media_publish pode ter saido mesmo com erro (22/11): nao repetir
         log("ATENCAO: rodada anterior parou no meio; conferir no Instagram antes de tentar de novo")
+        return
+    if item.get("release") and not item.get("ignorar_freio") and freio(fila, tok):
+        log("PARADO: duas variacoes seguidas sem entrega; revisar antes de continuar")
         return
     url_v, url_c, nomes = hospedar(item)
     try:
