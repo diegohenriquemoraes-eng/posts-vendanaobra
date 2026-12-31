@@ -149,3 +149,10 @@
 [30/12 21:53:43] nada devido agora
 [30/12 22:16:53] TESTE sem publicar t1-a ok
 [30/12 22:17:56] TESTE sem publicar t3-c ok
+[30/12 22:54:25] TESTE sem publicar t4-a ok
+[30/12 22:55:56] TESTE sem publicar t5-c ok
+[30/12 22:58:00] TESTE sem publicar t6-b ok
+[30/12 22:59:01] TESTE sem publicar t7-c ok
+[30/12 23:00:11] TESTE sem publicar t8-a ok
+[30/12 23:01:20] TESTE sem publicar t9-a ok
+[30/12 23:02:21] TESTE sem publicar t10-b ok
