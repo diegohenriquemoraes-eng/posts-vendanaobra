@@ -127,18 +127,26 @@ def devido(fila):
 
 
 def freio(fila, tok):
-    """Protecao do perfil (31/12/2026): se as 2 ultimas variacoes com 1 dia ou mais ficaram abaixo de 20 views, para a fila."""
-    hoje = agora().strftime("%Y-%m-%d")
-    velhas = [x for x in fila if x.get("release") and x.get("media_id") and x["data"] < hoje][-2:]
-    vs = []
-    for x in velhas:
+    """Protecao do perfil: para a fila se as 2 ultimas variacoes (1 dia ou mais) ficaram abaixo de 20 views (sem entrega)
+    ou se as 4 ultimas (3 dias ou mais) ficaram todas abaixo de 150 (entrega fraca; os testes de nov/2026 fizeram 165 a 794)."""
+    dia = lambda n: (agora() - timedelta(days=n)).strftime("%Y-%m-%d")
+    # retomada: item com "ignorar_freio" recomeca a contagem a partir dele
+    feitas = [x for x in fila if x.get("release") and x.get("media_id")]
+    marco = max([i for i, x in enumerate(feitas) if x.get("ignorar_freio")], default=0)
+    feitas = feitas[marco:]
+
+    def views(x):
         d = chamada(API + x["media_id"] + "/insights?" + urllib.parse.urlencode({"metric": "views", "access_token": tok}))
         if not d.get("data"):
             log("freio: sem numeros de", x["release"], d)
-            return False
-        vs.append(d["data"][0]["values"][0]["value"])
-    log("freio: views das ultimas", vs)
-    return len(vs) == 2 and max(vs) < 20
+            return None
+        return d["data"][0]["values"][0]["value"]
+    for quantas, idade, minimo in ((2, 1, 20), (4, 3, 150)):
+        vs = [views(x) for x in [x for x in feitas if x["data"] <= dia(idade)][-quantas:]]
+        log("freio: ultimas", quantas, vs, "minimo", minimo)
+        if len(vs) == quantas and None not in vs and max(vs) < minimo:
+            return True
+    return False
 
 
 def main():
@@ -198,7 +206,7 @@ def main():
         log("ATENCAO: rodada anterior parou no meio; conferir no Instagram antes de tentar de novo")
         return
     if item.get("release") and not item.get("ignorar_freio") and freio(fila, tok):
-        log("PARADO: duas variacoes seguidas sem entrega; revisar antes de continuar")
+        log("PARADO pelo freio: visualizacao baixa; revisar antes de continuar")
         return
     url_v, url_c, nomes = hospedar(item)
     try:
