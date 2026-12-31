@@ -27,6 +27,7 @@ jobs:
       DRIVE_CLIENT_SECRET: ${{ secrets.DRIVE_CLIENT_SECRET }}
       DRIVE_REFRESH: ${{ secrets.DRIVE_REFRESH }}
       GH_TOKEN: ${{ github.token }}
+      GH_PRIVADO: ${{ secrets.GH_PAT }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }

@@ -60,6 +60,14 @@ def drive_token():
 
 def hospedar(item):
     """Baixa o video do Drive e sobe video + capa como asset publico. Devolve (url_video, url_capa, nomes)."""
+    if item.get("release"):       # variacoes (30/12/2026): video e capa prontos no release privado do editor-nuvem
+        vid, capa = AQUI / f"{item['release']}.mp4", AQUI / f"{item['release']}-capa.jpg"
+        x = subprocess.run(["gh", "release", "download", "variacoes", "-R", "diegohenriquemoraes-eng/editor-nuvem", "-D", str(AQUI),
+                            "-p", vid.name, "-p", capa.name, "--clobber"], capture_output=True, text=True,
+                           env={**os.environ, "GH_TOKEN": os.environ.get("GH_PRIVADO") or os.environ.get("GH_TOKEN", "")})
+        if x.returncode:
+            raise SystemExit(f"release privado: {x.stderr[:200]}")
+        return publicar_asset(vid, capa)
     vid, capa = AQUI / f"{item['nome']}.mp4", AQUI / item["capa"]
     req = urllib.request.Request(f"https://www.googleapis.com/drive/v3/files/{item['video_drive']}?alt=media",
                                  headers={"Authorization": "Bearer " + drive_token()})
@@ -70,6 +78,10 @@ def hospedar(item):
                 break
             f.write(b)
     log("baixado do Drive:", vid.stat().st_size // 1000000, "MB")
+    return publicar_asset(vid, capa)
+
+
+def publicar_asset(vid, capa):
     if gh("release", "view", TAG, "-R", HOSPEDE).returncode:
         gh("release", "create", TAG, "-R", HOSPEDE, "--title", "Reel de teste (temporario)",
            "--notes", "Arquivos temporarios para a Graph API do Instagram; apagados depois da publicacao.")
@@ -112,6 +124,8 @@ def main():
     if "--checar" in sys.argv:   # confere Drive, Release e token do Instagram sem publicar nada
         at = drive_token()
         for x in fila:
+            if x.get("release") or x.get("media_id"):
+                continue
             m = json.load(urllib.request.urlopen(urllib.request.Request(
                 f"https://www.googleapis.com/drive/v3/files/{x['video_drive']}?fields=name,size",
                 headers={"Authorization": "Bearer " + at})))
