@@ -109,6 +109,13 @@ def esperar(tok, cid, voltas=60):
     return False
 
 
+def criar(tok, item, url_v, url_c):
+    return chamada(API + IG + "/media", urllib.parse.urlencode({
+        "media_type": "REELS", "video_url": url_v, "cover_url": url_c, "caption": item["legenda"],
+        "trial_params": json.dumps({"graduation_strategy": item.get("graduacao", "SS_PERFORMANCE")}),
+        "access_token": tok}).encode())
+
+
 def salvar(fila):
     FILA.write_text(json.dumps(fila, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -137,6 +144,33 @@ def main():
             print("release ok")
         print("instagram:", chamada(API + IG + "?" + urllib.parse.urlencode({"fields": "username", "access_token": token()})).get("username"))
         return
+    if "--testar" in sys.argv:   # envia ao Instagram e espera processar, SEM publicar (o container expira sozinho)
+        ok, tok = True, token()
+        for rel in sys.argv[sys.argv.index("--testar") + 1].split(","):
+            item = next(x for x in fila if x.get("release") == rel and not x.get("media_id"))
+            url_v, url_c, nomes = hospedar(item)
+            try:
+                r = criar(tok, item, url_v, url_c)
+                bom = "id" in r and esperar(tok, r["id"])
+                log("TESTE sem publicar", rel, "ok" if bom else r)
+                ok = ok and bom
+            finally:
+                limpar(nomes)
+        if not ok:
+            raise SystemExit("teste falhou")
+        return
+    if "--ensaio" not in sys.argv:
+        if any(str(x.get("publicado", "")).startswith(agora().strftime("%d/%m")) and x["data"][:4] == str(agora().year) for x in fila):
+            log("ja saiu um hoje; no maximo um por dia")
+            return
+        # o cron do GitHub atrasa: ele entra antes e espera aqui ate a hora marcada
+        hoje = next((x for x in fila if not x.get("media_id") and x["data"] == agora().strftime("%Y-%m-%d")), None)
+        if hoje and not devido(fila):
+            h, m = map(int, hoje["hora"].split(":"))
+            falta = (agora().replace(hour=h, minute=m, second=0, microsecond=0) - agora()).total_seconds()
+            if 0 < falta <= 5400:
+                log("esperando", round(falta / 60), "min ate", hoje["hora"])
+                time.sleep(falta + 1)
     item = devido(fila)
     if not item:
         log("nada devido agora")
@@ -150,10 +184,7 @@ def main():
         return
     url_v, url_c, nomes = hospedar(item)
     try:
-        r = chamada(API + IG + "/media", urllib.parse.urlencode({
-            "media_type": "REELS", "video_url": url_v, "cover_url": url_c, "caption": item["legenda"],
-            "trial_params": json.dumps({"graduation_strategy": item.get("graduacao", "SS_PERFORMANCE")}),
-            "access_token": tok}).encode())
+        r = criar(tok, item, url_v, url_c)
         if "id" not in r:
             log("container recusado:", r)
             return
