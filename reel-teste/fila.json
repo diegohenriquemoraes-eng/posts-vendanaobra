@@ -109,5 +109,152 @@
   "legenda": "Siga o @vendanaobra",
   "release": "t3-c",
   "nome": "variacao-t3-c"
+ },
+ {
+  "data": "2027-01-09",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t4-a",
+  "nome": "variacao-t4-a"
+ },
+ {
+  "data": "2027-01-10",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t6-b",
+  "nome": "variacao-t6-b"
+ },
+ {
+  "data": "2027-01-11",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t7-c",
+  "nome": "variacao-t7-c"
+ },
+ {
+  "data": "2027-01-12",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t9-a",
+  "nome": "variacao-t9-a"
+ },
+ {
+  "data": "2027-01-13",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t10-b",
+  "nome": "variacao-t10-b"
+ },
+ {
+  "data": "2027-01-14",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t5-c",
+  "nome": "variacao-t5-c"
+ },
+ {
+  "data": "2027-01-15",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t8-a",
+  "nome": "variacao-t8-a"
+ },
+ {
+  "data": "2027-01-16",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t4-b",
+  "nome": "variacao-t4-b"
+ },
+ {
+  "data": "2027-01-17",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t6-c",
+  "nome": "variacao-t6-c"
+ },
+ {
+  "data": "2027-01-18",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t7-a",
+  "nome": "variacao-t7-a"
+ },
+ {
+  "data": "2027-01-19",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t9-b",
+  "nome": "variacao-t9-b"
+ },
+ {
+  "data": "2027-01-20",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t10-c",
+  "nome": "variacao-t10-c"
+ },
+ {
+  "data": "2027-01-21",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t5-a",
+  "nome": "variacao-t5-a"
+ },
+ {
+  "data": "2027-01-22",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t8-b",
+  "nome": "variacao-t8-b"
+ },
+ {
+  "data": "2027-01-23",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t4-c",
+  "nome": "variacao-t4-c"
+ },
+ {
+  "data": "2027-01-24",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t6-a",
+  "nome": "variacao-t6-a"
+ },
+ {
+  "data": "2027-01-25",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t7-b",
+  "nome": "variacao-t7-b"
+ },
+ {
+  "data": "2027-01-26",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t9-c",
+  "nome": "variacao-t9-c"
+ },
+ {
+  "data": "2027-01-27",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t10-a",
+  "nome": "variacao-t10-a"
+ },
+ {
+  "data": "2027-01-28",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t5-b",
+  "nome": "variacao-t5-b"
+ },
+ {
+  "data": "2027-01-29",
+  "hora": "13:20",
+  "legenda": "Siga o @vendanaobra",
+  "release": "t8-c",
+  "nome": "variacao-t8-c"
  }
 ]

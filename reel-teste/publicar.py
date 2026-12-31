@@ -122,8 +122,12 @@ def salvar(fila):
 
 def devido(fila):
     hoje, hora = agora().strftime("%Y-%m-%d"), agora().strftime("%H:%M")
-    return next((x for x in fila if not x.get("media_id") and x["data"] <= hoje
-                 and (x["data"] < hoje or x["hora"] <= hora)), None)
+    # atrasado de outro dia tambem espera a hora marcada; item que falhou no media_publish e pulado (pode ter saido)
+    return next((x for x in fila if pendente(x) and x["data"] <= hoje and x["hora"] <= hora), None)
+
+
+def pendente(x):
+    return not x.get("media_id") and x.get("estado") not in ("publicando", "falhou")
 
 
 def freio(fila, tok):
@@ -142,7 +146,7 @@ def freio(fila, tok):
             return None
         return d["data"][0]["values"][0]["value"]
     for quantas, idade, minimo in ((2, 1, 20), (4, 3, 150)):
-        vs = [views(x) for x in [x for x in feitas if x["data"] <= dia(idade)][-quantas:]]
+        vs = [views(x) for x in [x for x in feitas if x.get("dia", x["data"]) <= dia(idade)][-quantas:]]
         log("freio: ultimas", quantas, vs, "minimo", minimo)
         if len(vs) == quantas and None not in vs and max(vs) < minimo:
             return True
@@ -183,11 +187,11 @@ def main():
             raise SystemExit("teste falhou")
         return
     if "--ensaio" not in sys.argv:
-        if any(str(x.get("publicado", "")).startswith(agora().strftime("%d/%m")) and x["data"][:4] == str(agora().year) for x in fila):
+        if any(x.get("dia") == agora().strftime("%Y-%m-%d") for x in fila):
             log("ja saiu um hoje; no maximo um por dia")
             return
         # o cron do GitHub atrasa: ele entra antes e espera aqui ate a hora marcada
-        hoje = next((x for x in fila if not x.get("media_id") and x["data"] == agora().strftime("%Y-%m-%d")), None)
+        hoje = next((x for x in fila if pendente(x) and x["data"] <= agora().strftime("%Y-%m-%d")), None)
         if hoje and not devido(fila):
             h, m = map(int, hoje["hora"].split(":"))
             falta = (agora().replace(hour=h, minute=m, second=0, microsecond=0) - agora()).total_seconds()
@@ -202,11 +206,12 @@ def main():
         print(item["nome"], item["data"], item["hora"], "|", item["legenda"])
         return
     tok = token()
-    if item.get("estado") in ("publicando", "falhou"):   # media_publish pode ter saido mesmo com erro (22/11): nao repetir
-        log("ATENCAO: rodada anterior parou no meio; conferir no Instagram antes de tentar de novo")
-        return
     if item.get("release") and not item.get("ignorar_freio") and freio(fila, tok):
         log("PARADO pelo freio: visualizacao baixa; revisar antes de continuar")
+        if not item.get("avisado"):     # falha uma vez so, para o GitHub avisar por e-mail
+            item["avisado"] = True
+            salvar(fila)
+            raise SystemExit("reel de teste parado pelo freio")
         return
     url_v, url_c, nomes = hospedar(item)
     try:
@@ -219,7 +224,7 @@ def main():
         if not esperar(tok, cid):
             log("FALHOU antes de publicar; a proxima rodada tenta de novo")
             return
-        item["estado"] = "publicando"
+        item["estado"], item["dia"] = "publicando", agora().strftime("%Y-%m-%d")
         salvar(fila)
         p = {}
         for n in range(3):
