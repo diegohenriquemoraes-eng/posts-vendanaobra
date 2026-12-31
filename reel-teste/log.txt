@@ -161,3 +161,4 @@
 [31/12 18:20:47] variacao-t1-a container 17961849027339625
 [31/12 18:21:51] PUBLICADO como teste variacao-t1-a https://www.instagram.com/reel/DhoLg3votpC/ {'id': '18092372612531221', 'is_shared_to_feed': False, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DhoLg3votpC/'}
 [31/12 18:30:41] ja saiu um hoje; no maximo um por dia
+[31/12 18:52:10] ja saiu um hoje; no maximo um por dia
