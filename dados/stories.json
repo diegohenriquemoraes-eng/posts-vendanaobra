@@ -4179,5 +4179,57 @@
     "navigation": 34
    }
   ]
+ },
+ {
+  "dia": "2026-12-31",
+  "seguidores": 16192,
+  "colhido_em": "2026-12-31 04:54",
+  "stories": [
+   {
+    "id": "18121832030027861",
+    "hora": "14:38",
+    "tipo": "VIDEO",
+    "views": 96,
+    "reach": 80,
+    "replies": 0,
+    "navigation": 87
+   },
+   {
+    "id": "18425534941083608",
+    "hora": "21:08",
+    "tipo": "VIDEO",
+    "views": 42,
+    "reach": 38,
+    "replies": 0,
+    "navigation": 40
+   },
+   {
+    "id": "18001783866114039",
+    "hora": "21:09",
+    "tipo": "VIDEO",
+    "views": 41,
+    "reach": 37,
+    "replies": 0,
+    "navigation": 38
+   },
+   {
+    "id": "18349380730278187",
+    "hora": "21:11",
+    "tipo": "VIDEO",
+    "views": 39,
+    "reach": 34,
+    "replies": 0,
+    "navigation": 37
+   },
+   {
+    "id": "18093655835711938",
+    "hora": "21:12",
+    "tipo": "VIDEO",
+    "views": 36,
+    "reach": 30,
+    "replies": 0,
+    "navigation": 33
+   }
+  ]
  }
 ]
