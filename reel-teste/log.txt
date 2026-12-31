@@ -147,3 +147,5 @@
 [30/12 04:15:46] nada devido agora
 [30/12 05:08:43] nada devido agora
 [30/12 21:53:43] nada devido agora
+[30/12 22:16:53] TESTE sem publicar t1-a ok
+[30/12 22:17:56] TESTE sem publicar t3-c ok
