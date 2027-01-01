@@ -4231,5 +4231,21 @@
     "navigation": 33
    }
   ]
+ },
+ {
+  "dia": "2027-01-01",
+  "seguidores": 16211,
+  "colhido_em": "2027-01-01 05:07",
+  "stories": [
+   {
+    "id": "18102396866689347",
+    "hora": "00:34",
+    "tipo": "VIDEO",
+    "views": 116,
+    "reach": 103,
+    "replies": 0,
+    "navigation": 105
+   }
+  ]
  }
 ]
