@@ -169,3 +169,4 @@
 [01/01 16:01:04] freio: ultimas 4 [] minimo 150
 [01/01 16:01:28] variacao-t2-a container 17962007868339625
 [01/01 16:02:32] PUBLICADO como teste variacao-t2-a https://www.instagram.com/reel/DhqgW2fOPjj/ {'id': '17895543882621394', 'is_shared_to_feed': False, 'media_product_type': 'REELS', 'permalink': 'https://www.instagram.com/reel/DhqgW2fOPjj/'}
+[01/01 18:40:19] ja saiu um hoje; no maximo um por dia
