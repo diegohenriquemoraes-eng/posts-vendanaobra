@@ -164,3 +164,4 @@
 [31/12 18:52:10] ja saiu um hoje; no maximo um por dia
 [31/12 19:11:16] ja saiu um hoje; no maximo um por dia
 [31/12 20:42:36] ja saiu um hoje; no maximo um por dia
+[01/01 03:55:10] nada devido agora
