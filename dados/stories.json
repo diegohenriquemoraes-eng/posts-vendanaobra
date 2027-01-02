@@ -4247,5 +4247,48 @@
     "navigation": 105
    }
   ]
+ },
+ {
+  "dia": "2027-01-02",
+  "seguidores": 16242,
+  "colhido_em": "2027-01-02 04:41",
+  "stories": [
+   {
+    "id": "18122457899608931",
+    "hora": "15:46",
+    "tipo": "VIDEO",
+    "views": 114,
+    "reach": 83,
+    "replies": 0,
+    "navigation": 100
+   },
+   {
+    "id": "18086293229448718",
+    "hora": "15:56",
+    "tipo": "VIDEO",
+    "views": 99,
+    "reach": 75,
+    "replies": 1,
+    "navigation": 84
+   },
+   {
+    "id": "18138620185749582",
+    "hora": "16:41",
+    "tipo": "VIDEO",
+    "views": 82,
+    "reach": 66,
+    "replies": 1,
+    "navigation": 74
+   },
+   {
+    "id": "18114295535340235",
+    "hora": "16:41",
+    "tipo": "IMAGE",
+    "views": 77,
+    "reach": 62,
+    "replies": 0,
+    "navigation": 74
+   }
+  ]
  }
 ]
